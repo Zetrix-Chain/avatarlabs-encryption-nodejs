@@ -1,0 +1,51 @@
+{
+    "name": "avatarlabs-encryption-nodejs",
+    "version": "1.0.0",
+    "description": "AvatarLabs encryption: key pairs, AVTR addresses, signatures, keystore",
+    "main": "lib/index.js",
+    "files": [
+        "lib",
+        "README.md",
+        "LICENSE"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "mocha",
+        "check:secrets": "eslint lib/"
+    },
+    "author": "AvatarLabs",
+    "license": "ISC",
+    "dependencies": {
+        "crypto-js": "^4.2.0",
+        "is-type-of": "^1.2.0",
+        "jsbn": "^1.1.0",
+        "long": "^5.3.2",
+        "randombytes": "^2.1.0",
+        "sha3": "^2.1.4",
+        "sjcl": "^1.0.7",
+        "sm-crypto": "^0.3.13"
+    },
+    "directories": {
+        "lib": "lib",
+        "test": "test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Zetrix-Chain/avatarlabs-encryption-nodejs.git"
+    },
+    "keywords": [
+        "avatarlabs",
+        "avatarlabs-encryption"
+    ],
+    "bugs": {
+        "url": "https://github.com/Zetrix-Chain/avatarlabs-encryption-nodejs/issues"
+    },
+    "homepage": "https://github.com/Zetrix-Chain/avatarlabs-encryption-nodejs#readme",
+    "devDependencies": {
+        "chai": "^4.1.2",
+        "eslint": "^10.15.0",
+        "mocha": "^5.2.0"
+    }
+}
